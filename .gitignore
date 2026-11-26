@@ -17,3 +17,7 @@ builds
 
 # Backup files
 *~.nib
+
+# IntelliJ / JetBrains IDEs
+.idea/
+*.iml
